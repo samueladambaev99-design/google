@@ -12,8 +12,7 @@ class Notification(models.Model):
     )
     type = models.CharField(
         max_length=70,
-        choices=NotificationType.choices
-    )
+    )    
     title = models.CharField(
         max_length=255
     )
